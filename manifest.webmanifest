@@ -1,0 +1,10 @@
+{
+  "name": "LoveSpace",
+  "short_name": "LoveSpace",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff8fb",
+  "theme_color": "#a72f68",
+  "description": "مساحتكم الخاصة ❤️",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
